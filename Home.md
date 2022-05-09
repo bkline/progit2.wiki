@@ -1,5 +1,5 @@
 Welcome to the progit2 wiki!
 
 - [ ] this
-- [ ] that
+- [X] that
 - [ ] other
